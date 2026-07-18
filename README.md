@@ -35,6 +35,18 @@
 
 ---
 
+## 🧠 AI Tools & Prompt Engineering
+
+![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/github%20copilot-121011?style=for-the-badge&logo=github&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+
+- 🗣️ **Professional Prompting:** Crafting highly structured, context-rich prompts (Zero-shot, Few-shot, Chain-of-Thought) for efficient code generation, algorithm optimization, and debugging.
+- ⚙️ **Workflow Automation:** Leveraging AI assistants to accelerate full-stack Java/Python development and SQL Server database architecture.
+- 🤖 **Applied ML:** Implementing and fine-tuning models like YOLO and EasyOCR for real-world computer vision applications.
+
+---
+
 ## 📌 Featured Projects
 
 | Project | Description | Stack |
@@ -42,15 +54,6 @@
 | 🚨 **ComuniAlerta** | Community incident & security alert management system | Java, Spring Boot, SQL Server |
 | 🔍 **License Plate Scanner** | YOLO + EasyOCR-based vehicle recognition | Python, YOLO, OpenCV |
 | 🎓 **SegurovecínoIA** | AI-powered neighborhood safety platform | Java, Python, ML |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zoloiia&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoloiia&layout=compact&theme=tokyonight" height="150"/>
-</p>
 
 ---
 
