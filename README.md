@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm David Díaz 👋</h1>
-<h3 align="center">Researcher · Full-Stack Developer · AI Developer · AI Enthusiast</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:7F52FF&height=200&section=header&text=Hi,%20I'm%20David%20D%C3%ADaz%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Researcher%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20AI%20Developer&descAlignY=55&descSize=18" alt="Header" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Researcher;Full-Stack+Developer;AI+Developer;AI+Enthusiast" alt="Typing SVG" />
@@ -62,7 +63,36 @@
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Zoloiia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zoloiia&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Zoloiia&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zoloiia/Zoloiia/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zoloiia/Zoloiia/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Zoloiia/Zoloiia/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
 ## 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-alejandro-david-diaz-quispe-a92147280/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Programming_on)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:00B4D8&height=120&section=footer" alt="Footer" />
+</p>
