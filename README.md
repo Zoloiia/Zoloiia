@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm David Díaz 👋</h1>
-<h3 align="center">Software Engineer · Java & Python Developer · AI Enthusiast</h3>
+<h3 align="center">Researcher · Full-Stack Developer · AI Developer · AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Machine+Learning+Explorer;Community+Safety+Systems+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Researcher;Full-Stack+Developer;AI+Developer;AI+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
