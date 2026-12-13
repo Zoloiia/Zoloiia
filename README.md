@@ -11,6 +11,7 @@
 
 - 🎓 Computer Science student from **Lima, Perú**
 - 🔭 Currently building **ComuniAlerta** — a community security alert & incident management system
+- 📦 Just shipped **[Gestor de Librerías](https://github.com/Zoloiia/gestor-librerias)** — a desktop app to manage pip, npm and winget packages on Windows
 - 🤖 Integrating **YOLO + OCR** for license plate detection in Python
 - 🧠 Researching **ML for phishing email detection** (thesis project)
 - 💡 Passionate about full-stack development, AI integration, and cybersecurity
@@ -31,6 +32,8 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
@@ -51,6 +54,8 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
+| 📦 **[Gestor de Librerías](https://github.com/Zoloiia/gestor-librerias)** | Windows desktop app to view, install, uninstall and disable pip, npm and winget packages, with live PyPI search | Python, Tkinter |
+| 💊 **[BI Medicamentos](https://github.com/Zoloiia/bimedicamento)** | Medication management web app | Java, Spring Boot, PostgreSQL |
 | 🚨 **ComuniAlerta** | Community incident & security alert management system | Java, Spring Boot, SQL Server |
 | 🔍 **License Plate Scanner** | YOLO + EasyOCR-based vehicle recognition | Python, YOLO, OpenCV |
 | 🎓 **SegurovecínoIA** | AI-powered neighborhood safety platform | Java, Python, ML |
